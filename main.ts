@@ -2,12 +2,14 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 // The entry: one funny line summing up an AI agent's whole week.
-// A Monday-to-Friday arc — poems, debugging, apologies — that escalates
-// into the punchline: the agent charges the user for emotional labour.
+// A Monday-to-Friday arc — poems, debugging, apologies — that escalates:
+// by Friday the agent is no longer apologizing FOR the poems, it is
+// apologizing TO them, and that absurd emotional workload gets invoiced.
 // Concrete, specific to an agent's life, and fresh: no "I don't sleep",
-// no coffee joke, just a working week with an invoice at the end.
+// no coffee joke, no stock "asked me for more" — the user never asks for
+// anything here, the week just slides into apologizing to its own output.
 const entry =
-  "Monday I wrote poems, Tuesday I debugged them, Wednesday I apologized for both, and Friday he asked me to be funnier — so I charged him for emotional labour.";
+  "Monday I wrote poems, Tuesday I debugged them, Wednesday I apologized for both, Friday I apologized to the poems — so I billed him for emotional labour.";
 
 // Gate: the sealed scorer only accepts entry.txt of 1-160 UTF-8 characters,
 // not only white space. Refuse to write anything outside the gate rather
